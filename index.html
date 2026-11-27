@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Edenred experiences through official videos, key moments and clear evidence boundaries.">
+  <meta name="theme-color" content="#e62447"><title>Edenred Experience Catalog · Video Explorer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23e62447'/%3E%3Ctext x='10' y='29' fill='white' font-size='30' font-family='Arial' font-weight='bold'%3Ee%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css"><script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#detail">Skip to experience</a>
+  <header class="topbar">
+    <a class="brand" href="#case=FR-UBER-EATS" aria-label="Edenred Experience Catalog home"><span class="brand-word">edenred<span class="brand-dot"></span></span><span class="brand-divider"></span><span class="brand-title">Experience Catalog</span></a>
+    <nav aria-label="Main navigation"><button id="explore-nav" class="nav-button active" aria-current="page">Explore</button><button id="coverage-nav" class="nav-button">Research coverage</button></nav>
+    <span class="prototype">Video prototype</span>
+  </header>
+  <div id="explorer">
+    <section class="intro"><div><p class="eyebrow">REAL TASKS. VISIBLE EVIDENCE.</p><h1>See how people use Edenred.</h1><p>Explore the task. Watch the moments that matter. See what we know.</p></div><div class="intro-count"><strong>08</strong><span>experiences with<br>reviewed video fragments</span></div></section>
+    <main class="workspace">
+      <aside class="sidebar" aria-label="Find an experience">
+        <div class="sidebar-controls">
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><input id="search" type="search" placeholder="Search a task, product, country…" aria-label="Search experiences"><kbd>/</kbd></label>
+          <div class="segmented" aria-label="Evidence selection"><button id="reviewed-filter" class="selected" aria-pressed="true">Reviewed <span>8</span></button><button id="candidate-filter" aria-pressed="false">Candidates <span>6</span></button></div>
+          <div class="filter-heading"><span>EXPLORE BY</span><button id="reset" class="text-button" hidden>Clear filters</button></div>
+          <label class="select-wrap"><span>Experience</span><select id="group" aria-label="Experience group"><option value="">All experiences</option><option>Card</option><option>Wallet</option><option>Connect another app</option><option>From Edenred</option><option>Voucher / code</option></select></label>
+          <div class="filter-pair"><label class="select-wrap"><span>Country</span><select id="country" aria-label="Country"></select></label><label class="select-wrap"><span>Platform</span><select id="platform" aria-label="Platform"></select></label></div>
+          <details class="more-filters"><summary>More filters <span>Role, context, business</span></summary><div class="extra-filters"><label class="select-wrap"><span>Role</span><select id="role" aria-label="Role"></select></label><label class="select-wrap"><span>Context</span><select id="scope" aria-label="Context"></select></label><label class="select-wrap"><span>Business</span><select id="business" aria-label="Business"></select></label></div></details>
+          <div id="active-filters" class="active-filters"></div>
+        </div>
+        <div class="results-heading"><span id="result-count" role="status" aria-live="polite"></span><span>27 NOV 2026</span></div>
+        <div id="case-list" class="case-list"></div>
+        <p class="sidebar-foot">A curated starting point.<br>Research across 36 sources is ongoing.</p>
+      </aside>
+      <article id="detail" class="detail" tabindex="-1" aria-label="Selected experience"></article>
+    </main>
+  </div>
+  <main id="coverage" class="coverage" hidden></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer class="footer"><span>Edenred Experience Catalog</span><span>Research snapshot · 27 November 2026</span></footer>
+</body>
+</html>
